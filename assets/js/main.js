@@ -37,7 +37,7 @@ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce
 var hasIO='IntersectionObserver' in window;
 /* 1) revelar elementos ao rolar */
 if(!reduce&&hasIO){
-var sel='.hero .wrap>div,.head,.svc,.promo,.about>*,.th-grid>*,.inc li,.xp,.zone .wrap>*,.contact>*,.resv>*,.faqw>*,details,.f-grid>*,.f-bottom';
+var sel='.hero .wrap>div,.head,.svc,.promo,.about>*,.th-grid>*,.inc li,.xp,.zone .wrap>*,.contact>*,.resv>*,.faqw>*,.faqw details,.f-grid>*,.f-bottom';
 var els=document.querySelectorAll(sel);
 els.forEach(function(el){
 var sibs=Array.prototype.filter.call(el.parentNode.children,function(c){return c.matches(sel);});
